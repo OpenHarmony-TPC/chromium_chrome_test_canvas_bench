@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "canvas_bench",
+        "License": "BSD-3-Clause",
+        "License File": "../../../../../LICENSE",
+        "Version Number": "a7b40ea5ae0239517d78845a5fc9b12976bfc732",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/canvas_bench.git@a7b40ea5ae0239517d78845a5fc9b12976bfc732",
+        "Description": "Chromium Canvas性能基准测试工具"
+    }
+]
